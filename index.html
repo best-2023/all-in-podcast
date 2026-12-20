@@ -331,33 +331,38 @@
       <main id="dir-view">
       <header class="intro">
         <h1><span class="en">All-In</span> 播客中文总结</h1>
-        <p class="lede">共 <strong>14 期</strong>（2026 年 10 月 21 日 – 12 月 16 日），从新到旧。<strong>目录按月份归档</strong>，点任意一期打开它的<strong>单期页</strong>——那一期的音频和图文只在打开时才加载，不打开不占流量。每期可听<strong>中文摘要朗读</strong>（0.75–2 倍速）；<strong>图文幻灯片</strong>左右滑动看重点，想看全文点卡内的「本章要点全文」。</p>
+        <p class="lede">共 <strong>15 期</strong>（2026 年 10 月 21 日 – 12 月 19 日），从新到旧。<strong>目录按月份归档</strong>，点任意一期打开它的<strong>单期页</strong>——那一期的音频和图文只在打开时才加载，不打开不占流量。每期可听<strong>中文摘要朗读</strong>（0.75–2 倍速）；<strong>图文幻灯片</strong>左右滑动看重点，想看全文点卡内的「本章要点全文」。</p>
         <div class="global-note"><strong>说明：</strong>音频是中文摘要朗读，<strong>不是原始播客录音</strong>；文中数字多为嘉宾<strong>说法或估计，未独立核实</strong>，每期文末有详细标注。配图为主题插画。</div>
       </header>
 
       <section class="toc" id="toc" aria-label="目录">
         <div class="toc-head">
           <h2>目录</h2>
-          <p>按<strong>年月</strong>归档，从新到旧 · 共 <strong>14 期</strong> · 中文朗读合计约 <strong>3 小时 12 分钟</strong></p>
+          <p>按<strong>年月</strong>归档，从新到旧 · 共 <strong>15 期</strong> · 中文朗读合计约 <strong>3 小时 30 分钟</strong></p>
         </div>
         <div class="toc-tools">
-          <span class="toc-progress" id="read-progress">已读 <strong>0</strong> / 14 期</span>
+          <span class="toc-progress" id="read-progress">已读 <strong>0</strong> / 15 期</span>
           <button type="button" id="filter-unread" aria-pressed="false">只看未读</button>
           <button type="button" id="mark-all-read">全部标为已读</button>
         </div>
         <p class="toc-note">已读状态保存在当前浏览器的本地存储（localStorage）里，只存在这台设备这个浏览器中，换设备或清除浏览器数据后会重置。</p>
-        <p class="toc-empty" id="toc-empty" hidden>全部 14 期都已读完，没有未读的了。</p>
+        <p class="toc-empty" id="toc-empty" hidden>全部 15 期都已读完，没有未读的了。</p>
 
         <div class="toc-month">
           <div class="toc-month-head">
             <h3>2026 年 12 月</h3>
-            <span class="range">3 期 · 12 月 5 日 – 16 日</span>
+            <span class="range">4 期 · 12 月 5 日 – 19 日</span>
 
           </div>
           <ol class="toc-list">
+            <li><a href="#/ep-2026-12-19" data-ep="ep-2026-12-19">
+              <span class="toc-date"><span class="toc-day">19</span><span class="toc-wd">周六</span></span>
+              <span class="toc-main"><span class="toc-title"><span class="new">最新</span>卢特尼克作证、市场反弹、递归自我改进的潜力、巴菲特泄露的遗嘱</span><span class="toc-meta">中文朗读 17:49 · 5 章图文</span></span>
+              <span class="toc-arrow" aria-hidden="true">&#8250;</span>
+            </a></li>
             <li><a href="#/ep-2026-12-16" data-ep="ep-2026-12-16">
               <span class="toc-date"><span class="toc-day">16</span><span class="toc-wd">周三</span></span>
-              <span class="toc-main"><span class="toc-title"><span class="new">最新</span>安迪·贾西：亚马逊的 AI 建设、万亿美元 AWS、开源、纽约市对亚马逊与数据中心之争</span><span class="toc-meta">中文朗读 15:24 · 8 章图文</span></span>
+              <span class="toc-main"><span class="toc-title">安迪·贾西：亚马逊的 AI 建设、万亿美元 AWS、开源、纽约市对亚马逊与数据中心之争</span><span class="toc-meta">中文朗读 15:24 · 8 章图文</span></span>
               <span class="toc-arrow" aria-hidden="true">&#8250;</span>
             </a></li>
             <li><a href="#/ep-2026-12-12" data-ep="ep-2026-12-12">
@@ -664,6 +669,7 @@
 
         /* ---------- 两层路由：目录页 / 单期页 ---------- */
         var EPISODES = [
+          { id: "ep-2026-12-19", date: "2026 年 12 月 19 日", short: "卢特尼克作证、市场反弹、递归自我改进的潜力、巴菲特泄露的遗嘱" },
           { id: "ep-2026-12-16", date: "2026 年 12 月 16 日", short: "安迪·贾西：亚马逊的 AI 建设、万亿美元 AWS、开源、纽约市对亚马逊与数据中心之争" },
           { id: "ep-2026-12-12", date: "2026 年 12 月 12 日", short: "Anthropic 俘获华盛顿、监管恐慌、开源成为靶子、美联储加息、衰退风险" },
           { id: "ep-2026-12-05", date: "2026 年 12 月 5 日", short: "黄仁勋遭国会质询、英伟达承压、加密恐慌、巴菲特的遗产" },
